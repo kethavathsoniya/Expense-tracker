@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Expense Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Personal Expense Tracker</h1>
+
+<div class="form">
+
+<input type="text" id="title" placeholder="Expense Title">
+<input type="number" id="amount" placeholder="Amount">
+<input type="text" id="category" placeholder="Category">
+<input type="date" id="date">
+
+<button onclick="addExpense()">Add Expense</button>
+
+</div>
+
+<h2>Total Expense: ₹ <span id="totalAmount">0</span></h2>
+
+<h2>Expenses</h2>
+<ul id="expenseList"></ul>
+
+<h2>Reports</h2>
+
+<button onclick="weeklyReport()">Weekly Report</button>
+<button onclick="monthlyReport()">Monthly Report</button>
+
+<h3 id="reportResult"></h3>
+
+<script src="script.js"></script>
+
+</body>
+</html>
